@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env*
+!.env.example
+out/
+*.log
+*.tsbuildinfo
+/nikhil-photo-original.png
+/Nikhil-Sahu-SDE-Resume.pdf
+/Nikhil-Sahu-Analyst-Resume.pdf
+/Nikhil-Sahu-NIC-Certificate.pdf
+/public/images/nikhil-sahu.png
